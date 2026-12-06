@@ -136,3 +136,36 @@ Each student must secure at least 60% marks separately in internal evaluation wi
 7. Long, L., and Zeng, X. (2022). *Beginning Deep Learning with TensorFlow: Work with Keras, MNIST Data Sets, and Advanced Neural Networks*. Apress.
 8. Bhowmik, M. K. (2024). *Computer Vision: Object Detection in Adversarial Vision*. CRC Press.
 9. Gallatin, K. and Albon, C. (2023). *Machine Learning with Python Cookbook: Practical Solutions from Preprocessing to Deep Learning*. O'Reilly Media, Inc.
+
+## 7. Notebooks
+
+Every notebook can be run in Google Colab without installing anything. Click a badge, then run the first code cell; it downloads the images and data the notebook needs.
+
+### Chapter 1
+
+| Notebook | Open |
+|---|---|
+| [data_augmentation.ipynb](Chapter1/notebooks/data_augmentation.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter1/notebooks/data_augmentation.ipynb) |
+| [edge_detection.ipynb](Chapter1/notebooks/edge_detection.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter1/notebooks/edge_detection.ipynb) |
+| [haar_cascade_face_detection.ipynb](Chapter1/notebooks/haar_cascade_face_detection.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter1/notebooks/haar_cascade_face_detection.ipynb) |
+| [image_filtering.ipynb](Chapter1/notebooks/image_filtering.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter1/notebooks/image_filtering.ipynb) |
+| [opencv_basics.ipynb](Chapter1/notebooks/opencv_basics.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter1/notebooks/opencv_basics.ipynb) |
+
+### Chapter 2
+
+| Notebook | Open |
+|---|---|
+| [1. Conv Layer Visualization.ipynb](Chapter2/notebooks/1.%20Conv%20Layer%20Visualization.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/1.%20Conv%20Layer%20Visualization.ipynb) |
+| [2. Pool Visualization.ipynb](Chapter2/notebooks/2.%20Pool%20Visualization.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/2.%20Pool%20Visualization.ipynb) |
+| [3. Load and Visualize FashionMNIST.ipynb](Chapter2/notebooks/3.%20Load%20and%20Visualize%20FashionMNIST.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/3.%20Load%20and%20Visualize%20FashionMNIST.ipynb) |
+| [4_1. Classify FashionMNIST, exercise.ipynb](Chapter2/notebooks/4_1.%20Classify%20FashionMNIST%2C%20exercise.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/4_1.%20Classify%20FashionMNIST%2C%20exercise.ipynb) |
+| [4_2. Classify FashionMNIST, solution 2.ipynb](Chapter2/notebooks/4_2.%20Classify%20FashionMNIST%2C%20solution%202.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/4_2.%20Classify%20FashionMNIST%2C%20solution%202.ipynb) |
+| [5_1. Feature viz for FashionMNIST.ipynb](Chapter2/notebooks/5_1.%20Feature%20viz%20for%20FashionMNIST.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter2/notebooks/5_1.%20Feature%20viz%20for%20FashionMNIST.ipynb) |
+
+### Chapter 4
+
+| Notebook | Open |
+|---|---|
+| [adaptive_otsu.ipynb](Chapter4/notebooks/adaptive_otsu.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter4/notebooks/adaptive_otsu.ipynb) |
+| [region_growing.ipynb](Chapter4/notebooks/region_growing.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter4/notebooks/region_growing.ipynb) |
+| [watershed.ipynb](Chapter4/notebooks/watershed.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nirajpahari/EEC-ComputerVision/blob/main/Chapter4/notebooks/watershed.ipynb) |
